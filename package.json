@@ -1,0 +1,1 @@
+{"bin":{"8rv":"bin/8rv.js"},"description":"Deterministic code review with position-verified findings: diff/scan rules across languages, agent delegation pack, SARIF/Markdown output, MCP server. Zero dependencies.","engines":{"node":">=18"},"license":"MIT","name":"8rv","scripts":{"demo":"node bin/8rv.js demo","test":"node --test"},"version":"1.0.0"}
