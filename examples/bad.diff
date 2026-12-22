@@ -1,0 +1,22 @@
+diff --git a/src/users.js b/src/users.js
+--- a/src/users.js
++++ b/src/users.js
+@@ -1,3 +1,12 @@
+ const db = require('./db');
++const apiKey = "sk-live-9f8e7d6c5b4a3210fedc";
++
++async function findUser(req, res) {
++  const rows = await db.query("SELECT * FROM users WHERE name = '" + req.query.name + "'");
++  const el = document.querySelector('#banner');
++  el.innerHTML = req.query.msg;
++  console.log('debug', rows);
++  // TODO: add pagination
++  return rows;
++}
+ module.exports = { findUser };
+diff --git a/package-lock.json b/package-lock.json
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -1,1 +1,2 @@
+ {}
++{"lockfileVersion": 3}

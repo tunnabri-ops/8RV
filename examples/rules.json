@@ -1,0 +1,1 @@
+[{"confidence":0.8,"fix":"Move the query into src/repositories/ and call it from here.","id":"no-direct-db-in-handler","langs":["javascript","typescript"],"message":"Handlers should go through the repository layer, not query the database directly.","pattern":"db\\.query\\(","severity":"minor"}]
